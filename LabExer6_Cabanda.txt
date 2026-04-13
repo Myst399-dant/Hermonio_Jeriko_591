@@ -1,0 +1,6 @@
+LabExer6_Cabanda
+1. When a duplicate value is inserted, it automatically goes to the right subtree because there is not condition for equality(==).
+
+2. The implementation of a del function would be searching for the node by moving left if the key is smaller and right if the key is larger. When a node is found, there are three cases to consider: if the node has no children it is simply removed, if the node has one child, the function returns that child to replace the deleted node, if the node has two children, it finds the inorder successor, replaces, the node's value with it, and deletes the successor node.
+3. A balanced Binary Search Tree keeps the height of the left and right subtrees nearly equal to each other. Their height is minimal, left and right subtrees slightly differ in height, and operations are fast, meaning search, insertion, and deletion are 0(log n). On the other hand, an unbalanced BST does not control height, meaning the height between the left and right subtrees may outweigh each other. Their operations will be O(n). 
+4. It implements into an AVL Tree by first searching elements like a normal BST. After each, insertion, it updates the height of the node and calculates the balance factor using the formula.

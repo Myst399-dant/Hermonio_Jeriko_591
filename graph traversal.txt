@@ -1,0 +1,10 @@
+graph traversal
+
+1.Which nodes did DFS visit first?
+	In order, DFS visited A, B, D, C, and lastly E.
+
+2.Which nodes did BFS visit first?
+	In order, the BFS visited A, B, C, D, and lastly E.
+
+3.What happens if you change 'A': ['B', 'C'] to 'A': ['C', 'B']? Try it.
+	If we change "C" and "B", it changes which node is visited first, hence the change in traversal of the nodes. 
